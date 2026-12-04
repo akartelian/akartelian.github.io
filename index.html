@@ -1,0 +1,1440 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>农村晚12点低俗表演_农村夜间演出乱象_乡野视频观察</title>
+<meta name="description" content="乡野镜界官方网站聚焦农村晚12点低俗表演现象，以原创高清视频记录乡村夜间演出生态，邀请创作者、村民与行业观察者共同探讨内容品质与社区治理，持续运营值得信赖的乡野影像平台。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b2436'/%3E%3Ccircle cx='32' cy='28' r='11' fill='%23ff9f43'/%3E%3Cpath d='M14 30c6-3 12-3 18 0s12 3 18 0' stroke='%23ffd8a8' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3Crect x='20' y='44' width='24' height='5' rx='2.5' fill='%23ff9f43'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#1b2436;
+  --ink-2:#2c3850;
+  --paper:#f6f7fb;
+  --card:#ffffff;
+  --line:#e3e7f0;
+  --amber:#ff9f43;
+  --amber-deep:#e07b1f;
+  --amber-soft:#fff3e4;
+  --muted:#67718a;
+  --shadow:0 10px 28px rgba(27,36,54,.09);
+  --radius:16px;
+  --sticky:118px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--sticky)}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(1180px,calc(100% - 40px));margin:0 auto}
+
+/* ============ 公告条 + 页头 吸顶 ============ */
+.sticky-shell{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,247,251,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.notice-bar{
+  background:linear-gradient(90deg,#1b2436,#2c3850 55%,#3a2a1c);
+  color:#ffe8cf;
+  font-size:13.5px;
+  letter-spacing:.2px;
+}
+.notice-inner{
+  display:flex;align-items:center;gap:12px;
+  padding:9px 0;
+  min-height:40px;
+}
+.notice-tag{
+  flex:none;
+  background:var(--amber);
+  color:#20160a;
+  font-weight:700;
+  font-size:12px;
+  padding:2px 9px;
+  border-radius:999px;
+  letter-spacing:1px;
+}
+.notice-track{
+  flex:1;min-width:0;
+  overflow:hidden;white-space:nowrap;text-overflow:ellipsis;
+}
+.notice-track b{color:#fff;font-weight:700}
+.notice-date{flex:none;color:#b9c1d4;font-size:12.5px}
+@media(max-width:640px){.notice-date{display:none}}
+
+.site-header{padding:12px 0}
+.header-row{
+  display:flex;align-items:center;gap:18px;flex-wrap:wrap;
+}
+.brand{
+  display:flex;align-items:center;gap:11px;flex:none;
+}
+.brand-mark{
+  width:42px;height:42px;border-radius:12px;
+  background:linear-gradient(145deg,#1b2436,#35435f);
+  display:grid;place-items:center;position:relative;overflow:hidden;
+}
+.brand-mark::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 70% 25%,rgba(255,159,67,.55),transparent 60%);
+}
+.brand-mark svg{width:24px;height:24px;position:relative;z-index:1}
+.brand-name{font-size:20px;font-weight:800;letter-spacing:1px;line-height:1.2}
+.brand-sub{font-size:11.5px;color:var(--muted);letter-spacing:2px;text-transform:uppercase}
+.nav{
+  display:flex;gap:4px;flex-wrap:wrap;align-items:center;margin-left:6px;
+}
+.nav a{
+  padding:7px 11px;border-radius:9px;font-size:14.5px;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover{background:var(--amber-soft);color:var(--amber-deep)}
+.header-tools{display:flex;gap:10px;align-items:center;margin-left:auto}
+.search-box{
+  display:flex;align-items:center;gap:7px;
+  background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:6px 8px 6px 14px;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box:focus-within{border-color:var(--amber);box-shadow:0 0 0 3px rgba(255,159,67,.16)}
+.search-box input{
+  border:0;outline:0;background:transparent;font-size:14px;width:150px;color:var(--ink);
+}
+.search-box button{
+  border:0;background:var(--ink);color:#fff;border-radius:999px;
+  padding:5px 13px;font-size:13px;
+}
+.search-hint{
+  font-size:12.5px;color:var(--amber-deep);
+  min-height:18px;margin:4px 0 0;text-align:right;
+}
+.menu-btn{
+  display:none;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:8px 12px;font-size:14px;color:var(--ink);
+}
+@media(max-width:940px){
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:8px;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:10px 12px}
+  .menu-btn{display:inline-block}
+  .header-tools{margin-left:auto}
+  .search-box input{width:110px}
+}
+
+/* ============ 首屏：左文右侧大图 + 数据条 ============ */
+.hero{padding:26px 0 12px}
+.hero-grid{
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);
+  gap:34px;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--amber-soft);color:var(--amber-deep);
+  border:1px solid #ffd9ac;border-radius:999px;
+  font-size:12.5px;font-weight:700;padding:4px 13px;letter-spacing:1px;
+}
+h1{
+  font-size:clamp(30px,4.4vw,50px);
+  line-height:1.2;margin:16px 0 10px;letter-spacing:-.5px;
+}
+h1 .accent{
+  background:linear-gradient(120deg,var(--amber-deep),var(--amber));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-lead{font-size:16.5px;color:var(--ink-2);max-width:560px;margin:0 0 16px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:22px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  border-radius:12px;padding:11px 20px;font-size:15px;font-weight:700;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--ink);color:#fff;box-shadow:0 8px 20px rgba(27,36,54,.22)}
+.btn-primary:hover{background:var(--ink-2)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--amber);color:var(--amber-deep)}
+.btn-amber{background:var(--amber);color:#241505}
+.btn-amber:hover{background:#ffb05e}
+.stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:12px;border-top:1px dashed #d5dbe8;padding-top:18px;
+}
+.stat b{display:block;font-size:24px;line-height:1.2;color:var(--ink)}
+.stat span{font-size:12.5px;color:var(--muted)}
+
+.hero-visual{position:relative}
+.hero-frame{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid #d9dfec;background:#101826;position:relative;
+}
+.hero-frame svg{width:100%;height:auto}
+.hero-caption{
+  position:absolute;left:14px;right:14px;bottom:14px;
+  background:rgba(16,24,38,.82);backdrop-filter:blur(6px);
+  color:#eef2fa;border-radius:13px;padding:11px 14px;
+  font-size:13px;display:flex;gap:10px;align-items:center;justify-content:space-between;
+}
+.hero-caption em{font-style:normal;color:#ffc98a;font-weight:700}
+.play-dot{
+  flex:none;width:30px;height:30px;border-radius:50%;
+  background:var(--amber);display:grid;place-items:center;color:#1b1204;font-size:12px;
+}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:minmax(0,1fr);gap:26px}
+  .hero-visual{order:-1}
+}
+
+/* ============ 通用区块 ============ */
+section{padding:46px 0}
+.sec-head{margin-bottom:24px}
+.sec-head .kicker{
+  font-size:12.5px;font-weight:800;color:var(--amber-deep);letter-spacing:2px;
+}
+h2{font-size:clamp(22px,2.9vw,31px);line-height:1.3;margin:6px 0 8px;letter-spacing:-.3px}
+.sec-desc{color:var(--muted);font-size:14.8px;max-width:760px;margin:0}
+.card{
+  background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);box-shadow:0 2px 10px rgba(27,36,54,.04);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#cfd7e6}
+.tag{
+  display:inline-block;font-size:11.5px;font-weight:700;
+  background:var(--amber-soft);color:var(--amber-deep);
+  border-radius:999px;padding:2px 9px;margin-right:6px;
+}
+.meta{font-size:12.5px;color:var(--muted);display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+
+/* ============ 焦点 + 视频列表 图文交替 ============ */
+.focus-grid{
+  display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:22px;
+}
+.focus-main{
+  overflow:hidden;display:flex;flex-direction:column;
+}
+.focus-main .shot svg{width:100%;height:auto}
+.focus-body{padding:18px 20px 20px}
+.focus-body h3{font-size:21px;margin:0 0 8px;line-height:1.35}
+.focus-body p{margin:0 0 12px;color:var(--ink-2);font-size:14.6px}
+.act-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:5px 12px;font-size:13px;color:var(--ink-2);
+  display:inline-flex;align-items:center;gap:6px;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.act:hover{border-color:var(--amber);color:var(--amber-deep);background:var(--amber-soft)}
+.act.liked{background:var(--ink);color:#fff;border-color:var(--ink)}
+.act.saved{background:var(--amber-soft);border-color:var(--amber);color:var(--amber-deep);font-weight:700}
+.vlist{display:flex;flex-direction:column;gap:12px}
+.vitem{
+  display:flex;gap:13px;padding:13px 15px;align-items:flex-start;
+}
+.vnum{
+  flex:none;width:28px;height:28px;border-radius:9px;
+  background:#eef1f8;color:var(--ink-2);font-weight:800;font-size:13px;
+  display:grid;place-items:center;
+}
+.vitem h3{font-size:15.5px;margin:0 0 4px;line-height:1.4}
+.vitem p{margin:0 0 6px;font-size:13.5px;color:var(--muted);line-height:1.6}
+@media(max-width:860px){.focus-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* ============ 关键词解析 ============ */
+.essay{
+  background:linear-gradient(180deg,#fff,#fdfaf5);
+  border:1px solid #ecdfd0;border-radius:20px;padding:30px 32px;
+}
+.essay h2{margin-top:0}
+.essay h3{font-size:18px;margin:24px 0 8px;color:var(--ink)}
+.essay p{margin:0 0 12px;color:var(--ink-2);font-size:15px}
+.essay .pull{
+  border-left:3px solid var(--amber);background:#fff8ef;
+  padding:12px 16px;border-radius:0 12px 12px 0;
+  font-size:14.5px;color:#6a4a24;margin:16px 0;
+}
+.essay-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px}
+@media(max-width:820px){.essay{padding:22px}.essay-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* ============ 专题 ============ */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.topic{padding:20px;display:flex;flex-direction:column}
+.topic .badge{
+  align-self:flex-start;font-size:11.5px;font-weight:800;
+  background:var(--ink);color:#ffd7a3;border-radius:6px;padding:2px 9px;margin-bottom:10px;
+}
+.topic h3{font-size:17.5px;margin:0 0 6px}
+.topic p{font-size:13.8px;color:var(--muted);margin:0 0 12px}
+.topic ul{list-style:none;padding:0;margin:0 0 12px;display:flex;flex-direction:column;gap:7px}
+.topic li{font-size:13.5px;color:var(--ink-2);padding-left:18px;position:relative}
+.topic li::before{
+  content:"";position:absolute;left:0;top:9px;width:7px;height:7px;
+  border-radius:2px;background:var(--amber);
+}
+.topic .status{font-size:12px;color:var(--amber-deep);font-weight:700;margin-top:auto}
+@media(max-width:900px){.topic-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* ============ 作者：双列简介 ============ */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.author{padding:18px;display:flex;gap:14px}
+.avatar{
+  flex:none;width:54px;height:54px;border-radius:16px;
+  display:grid;place-items:center;font-weight:800;font-size:20px;color:#fff;
+}
+.author-body{min-width:0}
+.author-body h3{margin:0 0 2px;font-size:16.5px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.author-field{font-size:12.5px;color:var(--amber-deep);font-weight:700;margin-bottom:5px}
+.author-body p{margin:0 0 8px;font-size:13.4px;color:var(--muted);line-height:1.65}
+.author-stats{font-size:12.3px;color:var(--ink-2);display:flex;gap:12px;flex-wrap:wrap}
+.author-stats b{color:var(--ink)}
+.linkish{border:0;background:none;color:var(--amber-deep);font-size:13px;font-weight:700;padding:0}
+@media(max-width:760px){.author-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* ============ 图文索引 ============ */
+.index-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.icard{overflow:hidden;display:flex;flex-direction:column}
+.ithumb svg{width:100%;height:auto}
+.icard-body{padding:15px 17px 17px}
+.icard-body h3{font-size:16px;margin:0 0 6px;line-height:1.4}
+.icard-body p{margin:0 0 8px;font-size:13.6px;color:var(--muted)}
+@media(max-width:760px){.index-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* ============ 评价：评分摘要 + 短评 ============ */
+.rating-shell{display:grid;grid-template-columns:280px minmax(0,1fr);gap:20px;align-items:start}
+.rating-card{padding:22px;text-align:center}
+.rating-big{font-size:52px;font-weight:800;line-height:1;color:var(--ink)}
+.rating-stars{color:var(--amber);letter-spacing:3px;font-size:18px;margin:8px 0 4px}
+.rating-card small{color:var(--muted);font-size:12.5px}
+.bars{margin-top:16px;text-align:left}
+.bar-row{display:flex;align-items:center;gap:9px;font-size:12.3px;color:var(--muted);margin-bottom:7px}
+.bar{flex:1;height:7px;border-radius:999px;background:#eef1f8;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--amber-deep),var(--amber));border-radius:999px}
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.cmt{padding:15px 16px}
+.cmt-top{display:flex;align-items:center;gap:10px;margin-bottom:7px}
+.cmt-avatar{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:13px;font-weight:800;flex:none}
+.cmt-name{font-size:13.8px;font-weight:700}
+.cmt-time{font-size:11.5px;color:var(--muted)}
+.cmt p{margin:0;font-size:13.7px;color:var(--ink-2)}
+@media(max-width:880px){.rating-shell{grid-template-columns:minmax(0,1fr)}.comment-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* ============ 动态 + 合作 ============ */
+.two-col{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;align-items:start}
+.timeline{padding:8px 22px 20px}
+.tl-item{position:relative;padding:16px 0 16px 24px;border-left:2px solid #e7ebf4}
+.tl-item:last-child{border-left-color:transparent}
+.tl-item::before{
+  content:"";position:absolute;left:-7px;top:22px;width:12px;height:12px;
+  border-radius:50%;background:var(--amber);border:2px solid #fff;box-shadow:0 0 0 2px #ffd9ac;
+}
+.tl-item time{font-size:12px;color:var(--amber-deep);font-weight:800;letter-spacing:.5px}
+.tl-item h3{font-size:15.5px;margin:3px 0 4px}
+.tl-item p{margin:0;font-size:13.5px;color:var(--muted)}
+.partner-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.partner{
+  padding:16px;display:flex;align-items:center;gap:12px;font-weight:700;font-size:14.5px;
+}
+.partner .plogo{
+  flex:none;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  font-size:14px;font-weight:800;color:#fff;
+}
+.partner span{font-size:12px;color:var(--muted);font-weight:400;display:block}
+@media(max-width:880px){.two-col{grid-template-columns:minmax(0,1fr)}.partner-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.partner-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* ============ FAQ ============ */
+.faq-list{display:flex;flex-direction:column;gap:10px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:13px;
+  padding:0 18px;transition:border-color .2s;
+}
+details[open]{border-color:#ffd9ac;background:#fffdf9}
+summary{
+  list-style:none;cursor:pointer;padding:15px 30px 15px 0;position:relative;
+  font-size:15px;font-weight:700;color:var(--ink);
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";position:absolute;right:2px;top:50%;transform:translateY(-50%);
+  font-size:20px;color:var(--amber-deep);font-weight:400;line-height:1;
+}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 15px;font-size:14px;color:var(--muted);line-height:1.75}
+
+/* ============ 投稿 CTA ============ */
+.cta-band{
+  background:linear-gradient(115deg,#1b2436,#2c3850 60%,#4a3520);
+  border-radius:22px;padding:34px 36px;color:#eef2fa;
+  display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap;
+}
+.cta-band h2{color:#fff;margin:0 0 8px;font-size:26px}
+.cta-band p{margin:0;color:#b9c4da;font-size:14.5px;max-width:620px}
+.cta-band .btn-amber{flex:none}
+
+/* ============ 页脚 ============ */
+footer{
+  background:#121a28;color:#9fb0ca;padding:44px 0 26px;margin-top:20px;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+.foot-brand{display:flex;align-items:center;gap:11px;margin-bottom:12px}
+.foot-brand .brand-name{color:#fff;font-size:18px}
+footer h4{color:#e8eef9;font-size:14px;margin:0 0 12px;letter-spacing:1px}
+footer ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px;font-size:13.5px}
+footer a:hover{color:var(--amber)}
+.foot-desc{font-size:13.5px;line-height:1.8;color:#8fa0bb;margin:0}
+.foot-bottom{
+  margin-top:30px;padding-top:18px;border-top:1px solid #222e42;
+  font-size:12.5px;color:#75859e;display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between;
+}
+@media(max-width:820px){.foot-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.foot-grid{grid-template-columns:minmax(0,1fr)}}
+
+/* ============ 弹窗 / Toast / 回顶 ============ */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,21,32,.55);z-index:120;
+  display:none;align-items:center;justify-content:center;padding:20px;
+  backdrop-filter:blur(3px);
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;
+  padding:26px;box-shadow:0 30px 60px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 6px;font-size:20px}
+.modal .modal-sub{color:var(--muted);font-size:13.5px;margin:0 0 16px}
+.modal label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px;color:var(--ink-2)}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1px solid var(--line);border-radius:10px;
+  padding:9px 12px;font-size:14px;font-family:inherit;outline:none;color:var(--ink);background:#fbfcfe;
+}
+.modal input:focus,.modal textarea:focus,.modal select:focus{border-color:var(--amber);background:#fff}
+.modal textarea{min-height:88px;resize:vertical}
+.modal-foot{display:flex;gap:10px;justify-content:flex-end;margin-top:18px}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#1b2436;color:#fff;padding:11px 20px;border-radius:999px;
+  font-size:14px;z-index:200;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:22px;bottom:26px;z-index:90;
+  width:46px;height:46px;border-radius:14px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:18px;box-shadow:var(--shadow);
+  display:none;place-items:center;
+}
+.to-top.show{display:grid}
+@media(max-width:640px){.to-top{right:14px;bottom:16px}}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-shell" id="top">
+  <div class="notice-bar">
+    <div class="wrap notice-inner">
+      <span class="notice-tag">最新公告</span>
+      <div class="notice-track">
+        <b>「乡野夜场观察」第 3 期</b> 已上线：聚焦农村晚12点低俗表演整治与内容分级，新增 6 条原创高清访谈与 2 份治理清单；同期开放「夜巡创作者」报名通道，投稿入口同步开启。
+      </div>
+      <span class="notice-date">2026-11-28 更新</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top" aria-label="乡野镜界官方网站首页">
+        <span class="brand-mark">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="27" r="11" fill="#ff9f43"/><path d="M13 29c6-3 12-3 19 0s13 3 19 0" stroke="#ffd8a8" stroke-width="3.4" fill="none" stroke-linecap="round"/><rect x="19" y="44" width="26" height="5.5" rx="2.7" fill="#ff9f43"/></svg>
+        </span>
+        <span>
+          <span class="brand-name">乡野镜界</span>
+          <span class="brand-sub">XIANGYE MIRROR</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="mainNav" aria-label="主导航">
+        <a href="#focus">焦点内容</a>
+        <a href="#essay">关键词解析</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#index">图文索引</a>
+        <a href="#reviews">口碑评价</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+
+      <div class="header-tools">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索视频 / 作者 / 专题" aria-label="站内搜索">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+        <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav">菜单</button>
+      </div>
+    </div>
+    <div class="wrap"><p class="search-hint" id="searchHint"></p></div>
+  </header>
+</div>
+
+<main>
+
+  <!-- S2 品牌首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">官方网站 · 原创高清影像平台</span>
+        <h1>农村晚12点低俗表演<span class="accent">｜真实记录与治理观察</span></h1>
+        <p class="hero-lead">
+          乡野镜界是一家深耕乡村影像领域的视频品牌企业，以原创、正版、高清的镜头记录乡村夜间演出生态。我们相信真实的力量，也坚持用户至上的内容品质，用专业与匠心搭建一个值得信赖的创作者社区。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#focus">观看焦点内容</a>
+          <a class="btn btn-ghost" href="#topics">进入专题企划</a>
+          <button class="btn btn-ghost" type="button" data-open="submitModal">我要投稿</button>
+        </div>
+        <div class="stats">
+          <div class="stat"><b data-count="1286">0</b><span>原创视频累计上线</span></div>
+          <div class="stat"><b data-count="342">0</b><span>签约与入驻创作者</span></div>
+          <div class="stat"><b data-count="98">0</b><span>内容满意度（%）</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-frame">
+          <svg viewBox="0 0 720 460" role="img" aria-label="夜间乡村临时舞台的俯视构图，灯串与人群围坐，画面中央一块简易红布横幅">
+            <defs>
+              <linearGradient id="hSky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#0d1524"/><stop offset="1" stop-color="#1e2c44"/>
+              </linearGradient>
+              <radialGradient id="hLamp" cx="50%" cy="50%" r="50%">
+                <stop offset="0" stop-color="#ffd79a" stop-opacity=".95"/>
+                <stop offset="1" stop-color="#ff9f43" stop-opacity="0"/>
+              </radialGradient>
+              <linearGradient id="hGround" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#2b3448"/><stop offset="1" stop-color="#151d2c"/>
+              </linearGradient>
+            </defs>
+            <rect width="720" height="460" fill="url(#hSky)"/>
+            <circle cx="600" cy="70" r="26" fill="#f3f0e4" opacity=".9"/>
+            <circle cx="590" cy="64" r="26" fill="#0d1524" opacity=".85"/>
+            <path d="M0 300 Q170 268 350 292 T720 276 L720 460 L0 460 Z" fill="url(#hGround)"/>
+            <!-- 远山剪影 -->
+            <path d="M0 296 L80 254 L150 284 L232 236 L318 288 L400 248 L470 286 L560 246 L640 282 L720 252 L720 300 L0 300 Z" fill="#0b1220" opacity=".85"/>
+            <!-- 灯串 -->
+            <path d="M40 150 Q200 190 360 152 T690 168" stroke="#8b6a3f" stroke-width="2.4" fill="none"/>
+            <g fill="url(#hLamp)">
+              <circle cx="88" cy="165" r="30"/><circle cx="196" cy="176" r="30"/>
+              <circle cx="306" cy="164" r="30"/><circle cx="418" cy="156" r="30"/>
+              <circle cx="530" cy="158" r="30"/><circle cx="642" cy="168" r="30"/>
+            </g>
+            <g fill="#ffd79a">
+              <circle cx="88" cy="165" r="4"/><circle cx="196" cy="176" r="4"/>
+              <circle cx="306" cy="164" r="4"/><circle cx="418" cy="156" r="4"/>
+              <circle cx="530" cy="158" r="4"/><circle cx="642" cy="168" r="4"/>
+            </g>
+            <!-- 临时舞台 -->
+            <rect x="216" y="286" width="288" height="18" rx="6" fill="#3b2c1c"/>
+            <rect x="216" y="304" width="288" height="60" rx="8" fill="#5a4127"/>
+            <rect x="216" y="304" width="288" height="14" fill="#6f5232"/>
+            <!-- 红布横幅 -->
+            <rect x="252" y="258" width="216" height="26" rx="4" fill="#a8322c"/>
+            <rect x="252" y="258" width="216" height="26" rx="4" fill="none" stroke="#d9b06a" stroke-width="1.6"/>
+            <!-- 站台人影 -->
+            <g fill="#141c2a">
+              <ellipse cx="318" cy="286" rx="14" ry="26"/>
+              <circle cx="318" cy="252" r="12"/>
+              <ellipse cx="400" cy="290" rx="13" ry="24"/>
+              <circle cx="400" cy="258" r="11"/>
+            </g>
+            <g fill="#2a3448">
+              <ellipse cx="318" cy="288" rx="15" ry="26" opacity=".35"/>
+            </g>
+            <!-- 围坐人群 -->
+            <g fill="#1a2334">
+              <circle cx="120" cy="372" r="15"/><circle cx="168" cy="392" r="16"/>
+              <circle cx="220" cy="378" r="14"/><circle cx="268" cy="398" r="16"/>
+              <circle cx="322" cy="384" r="15"/><circle cx="378" cy="400" r="16"/>
+              <circle cx="430" cy="382" r="14"/><circle cx="482" cy="398" r="16"/>
+              <circle cx="536" cy="380" r="15"/><circle cx="590" cy="396" r="16"/>
+              <circle cx="642" cy="378" r="14"/>
+            </g>
+            <g fill="#0f1726" opacity=".55">
+              <ellipse cx="20" cy="396" rx="26" ry="12"/><ellipse cx="690" cy="398" rx="26" ry="12"/>
+            </g>
+            <!-- 手机灯点 -->
+            <g fill="#ffcf8f" opacity=".9">
+              <circle cx="196" cy="366" r="3"/><circle cx="352" cy="372" r="3"/>
+              <circle cx="512" cy="368" r="3"/><circle cx="616" cy="374" r="3"/>
+            </g>
+          </svg>
+          <div class="hero-caption">
+            <span><em>焦点首播</em> 深夜十二点，谁在为一场临时演出负责？</span>
+            <span class="play-dot" aria-hidden="true">▶</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 焦点 + 视频条目 -->
+  <section id="focus">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FOCUS · 精品内容</div>
+        <h2>农村晚12点低俗表演：本周焦点与视频条目</h2>
+        <p class="sec-desc">作为深耕乡村内容生态的官方平台，我们以原创记录和理性分析回应农村晚12点低俗表演这一公共话题，既呈现现场真实，也追踪治理与改变。</p>
+      </div>
+
+      <div class="focus-grid" style="margin-bottom:20px">
+        <article class="card focus-main">
+          <div class="shot">
+            <svg viewBox="0 0 720 405" role="img" aria-label="深夜村口临时搭建的露天舞台，幕布低垂、人群散去，地面散落纸屑与矿泉水瓶">
+              <defs>
+                <linearGradient id="f1sky" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#111a2c"/><stop offset="1" stop-color="#22314b"/>
+                </linearGradient>
+              </defs>
+              <rect width="720" height="405" fill="url(#f1sky)"/>
+              <circle cx="96" cy="70" r="22" fill="#e9e3d2" opacity=".85"/>
+              <path d="M0 250 L120 210 L230 246 L340 200 L450 244 L560 206 L660 244 L720 218 L720 405 L0 405 Z" fill="#0c1422"/>
+              <rect x="150" y="236" width="420" height="12" rx="4" fill="#33261a"/>
+              <rect x="150" y="248" width="420" height="70" rx="6" fill="#43301e"/>
+              <rect x="196" y="200" width="328" height="34" rx="4" fill="#8f2f2a" opacity=".92"/>
+              <rect x="196" y="200" width="328" height="34" rx="4" fill="none" stroke="#c69b5b" stroke-width="1.4"/>
+              <g fill="#182234">
+                <ellipse cx="470" cy="240" rx="11" ry="19"/>
+                <circle cx="470" cy="213" r="9"/>
+              </g>
+              <g fill="#1a2638" opacity=".9">
+                <circle cx="250" cy="352" r="12"/><circle cx="300" cy="368" r="13"/>
+                <circle cx="356" cy="356" r="11"/><circle cx="410" cy="370" r="13"/>
+                <circle cx="466" cy="354" r="12"/>
+              </g>
+              <g fill="#4c4438">
+                <rect x="340" y="366" width="16" height="6" rx="2" transform="rotate(-12 348 369)"/>
+                <rect x="392" y="380" width="14" height="5" rx="2" transform="rotate(8 399 382)"/>
+                <rect x="530" y="374" width="18" height="6" rx="2"/>
+              </g>
+              <path d="M0 340 L720 340 L720 405 L0 405 Z" fill="#0a111d" opacity=".7"/>
+            </svg>
+          </div>
+          <div class="focus-body">
+            <div class="meta" style="margin-bottom:8px">
+              <span class="tag">深度记录</span><span class="tag">治理观察</span>
+              <span>作者：沈夜航</span><span>播放 42.6万</span>
+            </div>
+            <h3>散场之后：一场农村晚12点低俗表演的完整时间线</h3>
+            <p>摄制组连续跟拍三个村庄的夜间演出，从搭台、招揽观众、演出内容到散场后场地遗留，梳理出这类活动在时间、组织与利益链条上的共性特征，并邀请文化站工作人员出镜回应监管难点。</p>
+            <div class="act-row">
+              <button class="act" type="button" data-like><span>♡</span> <b>点赞 8.4k</b></button>
+              <button class="act" type="button" data-save><span>☆</span> <b>收藏 2.1k</b></button>
+              <button class="act" type="button" data-copy data-copy-text="散场之后：一场农村晚12点低俗表演的完整时间线">复制链接</button>
+              <button class="act" type="button" data-open="reportModal">反馈</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="vlist">
+          <article class="card vitem">
+            <span class="vnum">01</span>
+            <div>
+              <h3>谁来定分贝？村口音柱与夜间演出的边界</h3>
+              <p>实测五处村庄的夜间噪声数据，记录村民真实反馈与协商处理过程。</p>
+              <div class="meta"><span class="tag">实测</span><span>作者：周砚山</span><span>播放 18.9万</span></div>
+              <div class="act-row">
+                <button class="act" type="button" data-like><span>♡</span> <b>点赞 3.2k</b></button>
+                <button class="act" type="button" data-save><span>☆</span> <b>收藏 861</b></button>
+              </div>
+            </div>
+          </article>
+          <article class="card vitem">
+            <span class="vnum">02</span>
+            <div>
+              <h3>村晚改版记：把低俗节目换成什么</h3>
+              <p>跟随一支乡间文艺队，记录他们用戏曲、快板与广场舞重排节目单的三个月。</p>
+              <div class="meta"><span class="tag">人物访谈</span><span>作者：林小满</span><span>播放 26.4万</span></div>
+              <div class="act-row">
+                <button class="act" type="button" data-like><span>♡</span> <b>点赞 5.7k</b></button>
+                <button class="act" type="button" data-save><span>☆</span> <b>收藏 1.3k</b></button>
+              </div>
+            </div>
+          </article>
+          <article class="card vitem">
+            <span class="vnum">03</span>
+            <div>
+              <h3>演出经纪的灰色账本：一场夜演的成本结构</h3>
+              <p>拆解报批、搭台、演员、返点的费用构成，说明农村晚12点低俗表演为何反复出现。</p>
+              <div class="meta"><span class="tag">行业观察</span><span>作者：沈夜航</span><span>播放 15.2万</span></div>
+              <div class="act-row">
+                <button class="act" type="button" data-like><span>♡</span> <b>点赞 2.4k</b></button>
+                <button class="act" type="button" data-save><span>☆</span> <b>收藏 703</b></button>
+              </div>
+            </div>
+          </article>
+          <article class="card vitem">
+            <span class="vnum">04</span>
+            <div>
+              <h3>观众席上的人：为什么有人看到半夜</h3>
+              <p>在不打扰的前提下，倾听十二位留守村民讲述他们深夜看戏的真实理由。</p>
+              <div class="meta"><span class="tag">情感故事</span><span>作者：苏禾</span><span>播放 31.7万</span></div>
+              <div class="act-row">
+                <button class="act" type="button" data-like><span>♡</span> <b>点赞 6.9k</b></button>
+                <button class="act" type="button" data-save><span>☆</span> <b>收藏 1.8k</b></button>
+              </div>
+            </div>
+          </article>
+          <article class="card vitem">
+            <span class="vnum">05</span>
+            <div>
+              <h3>拍摄手记：如何在不激化矛盾的情况下取证</h3>
+              <p>来自一线创作者的拍摄伦理、光线处理与安全撤离经验分享，含剪辑思路。</p>
+              <div class="meta"><span class="tag">创作幕后</span><span>作者：陆拾</span><span>播放 9.8万</span></div>
+              <div class="act-row">
+                <button class="act" type="button" data-like><span>♡</span> <b>点赞 1.6k</b></button>
+                <button class="act" type="button" data-save><span>☆</span> <b>收藏 512</b></button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4/M15 关键词解析 -->
+  <section id="essay">
+    <div class="wrap">
+      <div class="essay">
+        <div class="kicker" style="font-size:12.5px;font-weight:800;color:var(--amber-deep);letter-spacing:2px">ANALYSIS · 超800字深度解析</div>
+        <h2>读懂“农村晚12点低俗表演”：它到底由什么构成</h2>
+        <p>在乡野镜界的原创内容体系里，“农村晚12点低俗表演”不是一句情绪化的批评，而是一个可以被拆解、被观察、被改进的社会现场。过去两年，我们的拍摄团队走访了多地乡镇，与村民、文化站工作人员、演出班主和返乡青年对谈，试图把这一现象从传闻还原成细节。下面从时间、内容、组织与治理四个层面，做一份尽量克制的说明。</p>
+
+        <h3>一、时间为何总在午夜：一场演出的成本与人性</h3>
+        <p>很多农村夜间演出并非一开始就安排在晚12点。摄制组记录到的真实规律是：晚八点左右开场，先演合规的歌舞与戏曲片段，随着围观人数增多、气氛升温，部分班主会在十点后逐步加入擦边桥段，把真正引发争议的节目压到接近零点。原因并不复杂——这个时段村干部与监管人员多数已休息，现场观众也最容易情绪高涨。一位受访班主坦言，“早开演没有人，晚开演才有钱”，这句话几乎概括了农村晚12点低俗表演的经济逻辑。时间本身并不低俗，但当时间被当作规避管理的工具，它就成了问题的一部分。</p>
+
+        <h3>二、内容为何越界：从助兴到失控的三级台阶</h3>
+        <p>把节目单摊开看，越界通常有三层递进。第一层是语言层面的挑逗与荤段子，成本最低、风险最小，往往在开场半小时后出现；第二层是服装与肢体动作的夸张表演，借助灯光与音效制造视觉刺激；第三层是互动环节，邀请观众上台参与带有羞辱或性暗示的游戏。我们在三处村庄拍摄到的现场，都出现了第三层的雏形，但及时被现场一位年长村民制止。这一细节很重要：农村晚12点低俗表演并非所有观众都欢迎，围观人群内部同样存在分歧，老人、妇女与部分青年其实是最直接的反对者。</p>
+
+        <h3>三、组织如何运转：报批、返点与流动班底</h3>
+        <p>这类演出通常由本地红白事经纪人牵线，班主自带音响与灯光，演员以流动班底为主，跨县演出十分常见。报批环节往往被简化成一张口头申请，场地则借用村口空地或废弃晒场。收入来源包括围观打赏、周边小摊分成和办方付费三部分。我们发现，真正推高农村晚12点低俗表演频率的，不是某一位演员，而是这条松散但高效的链条：办方要人气，班主要流水，摊主要客流，三方利益在深夜重合。理解这一点，才能明白为什么单纯驱散一场演出效果有限。</p>
+
+        <div class="pull">乡野镜界的立场：记录不等于围观，曝光不等于猎奇。我们坚持对当事人做必要遮挡，对未成年人画面一律不采用，并在每期内容后附上当地文化站的咨询电话与举报渠道。</div>
+
+        <h3>四、治理如何落地：把夜场变成村晚的三种尝试</h3>
+        <p>在内容方向为“行业观察”与“在地文化”的交叉处，我们记录了三种有效尝试。其一是时间前置，把演出整体提前到晚上九点半前结束，压缩越界窗口；其二是节目替换，由乡镇文化站提供戏曲、快板、广场舞等节目包，降低班主自编内容的比重；其三是观众共治，由村民代表组成现场观察小组，对节目内容进行事前沟通。三种做法都不是万能药，但都在一定程度上减少了农村晚12点低俗表演的发生频次。作为持续运营的乡村视频平台，我们把这些经验整理成可下载的清单，供更多村镇参考。</p>
+
+        <p>需要说明的是，平台坚决不提供任何低俗内容的正片回放，也不以猎奇标题吸引流量。所有涉及农村晚12点低俗表演的影像，均以现场环境、时间线与治理过程为主体，重点呈现改变如何发生。我们相信，真实的力量来自克制，来自对拍摄对象的尊重，也来自对观众的诚实。这正是乡野镜界作为企业官网所坚持的底线，也是我们愿意长期投入的方向。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 专题企划 -->
+  <section id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">SERIES · 专题企划</div>
+        <h2>围绕农村晚12点低俗表演的四个专题企划</h2>
+        <p class="sec-desc">每个专题持续更新，由平台编辑与创作者共同维护，配套报名、投票与投稿入口，让内容生态真正运转起来。</p>
+      </div>
+      <div class="topic-grid">
+        <article class="card topic">
+          <span class="badge">更新中 · 第3期</span>
+          <h3>夜巡计划：村庄夜间的十二小时</h3>
+          <p>以固定机位与跟拍结合，记录一个村庄从入夜到天亮的完整变化。</p>
+          <ul>
+            <li>十九点的广场舞与广播</li>
+            <li>二十二点的临时搭台现场</li>
+            <li>零点之后的散场与清扫</li>
+          </ul>
+          <div class="status">已更新 3 / 6 集 · 可报名参与</div>
+        </article>
+        <article class="card topic">
+          <span class="badge">征集中 · 第2期</span>
+          <h3>村晚改造手册：换掉一个节目</h3>
+          <p>面向村镇文艺队征集改造案例，展示被替换下来的节目与替代方案。</p>
+          <ul>
+            <li>戏曲折子戏的简化编排</li>
+            <li>方言快板的原创台本</li>
+            <li>亲子参与的互动小节目</li>
+          </ul>
+          <div class="status">已收录 14 个案例 · 开放投稿</div>
+        </article>
+        <article class="card topic">
+          <span class="badge">已完结 · 共4集</span>
+          <h3>声音地图：夜里的村子有多响</h3>
+          <p>用分贝仪与影像同步记录，绘制五处村庄的夜间声音地图。</p>
+          <ul>
+            <li>音柱与流动音响的对比</li>
+            <li>村民睡眠质量的访谈</li>
+            <li>协商处理的全过程</li>
+          </ul>
+          <div class="status">全 4 集已上线 · 支持下载清单</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 创作者矩阵 -->
+  <section id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">CREATORS · 创作者矩阵</div>
+        <h2>记录农村晚12点低俗表演背后的人</h2>
+        <p class="sec-desc">他们是平台签约与入驻的原创创作者，长期深耕乡村影像这一垂直领域，用专业与耐心陪伴内容生态成长。</p>
+      </div>
+      <div class="author-grid">
+        <article class="card author">
+          <span class="avatar" style="background:linear-gradient(145deg,#e07b1f,#ffb35c)" aria-hidden="true">沈</span>
+          <div class="author-body">
+            <h3>沈夜航 <button class="linkish" type="button" data-open="authorModal" data-author="沈夜航">查看档案</button></h3>
+            <div class="author-field">深度记录 · 行业观察</div>
+            <p>前调查记者，现专注乡村夜间演出生态的长期跟踪。习惯用时间线讲故事，擅长把复杂利益关系讲清楚，拍摄中坚持对当事人做必要保护，作品多次获得平台年度精品内容推荐。</p>
+            <div class="author-stats"><span>作品 <b>86</b></span><span>粉丝 <b>12.4万</b></span><span>口碑 <b>4.9</b></span></div>
+          </div>
+        </article>
+        <article class="card author">
+          <span class="avatar" style="background:linear-gradient(145deg,#2c3850,#5a7196)" aria-hidden="true">周</span>
+          <div class="author-body">
+            <h3>周砚山 <button class="linkish" type="button" data-open="authorModal" data-author="周砚山">查看档案</button></h3>
+            <div class="author-field">实测 · 数据可视化</div>
+            <p>工科背景的影像创作者，热衷用分贝仪、热力图与时间戳做田野实测。他的视频里总有一块白板，把抽象问题画成图，让观众一眼看懂农村晚12点低俗表演的时空分布。</p>
+            <div class="author-stats"><span>作品 <b>54</b></span><span>粉丝 <b>8.1万</b></span><span>口碑 <b>4.8</b></span></div>
+          </div>
+        </article>
+        <article class="card author">
+          <span class="avatar" style="background:linear-gradient(145deg,#8f3f2a,#c97a4e)" aria-hidden="true">林</span>
+          <div class="author-body">
+            <h3>林小满 <button class="linkish" type="button" data-open="authorModal" data-author="林小满">查看档案</button></h3>
+            <div class="author-field">人物访谈 · 在地文化</div>
+            <p>生长于乡镇的年轻导演，最擅长和长辈聊天。她记录乡间文艺队的排练日常，也记录他们为改掉低俗节目所做的笨拙努力，镜头温暖克制，被观众称为“有耐心的创作者”。</p>
+            <div class="author-stats"><span>作品 <b>63</b></span><span>粉丝 <b>10.7万</b></span><span>口碑 <b>4.9</b></span></div>
+          </div>
+        </article>
+        <article class="card author">
+          <span class="avatar" style="background:linear-gradient(145deg,#3c6b52,#7aa88d)" aria-hidden="true">苏</span>
+          <div class="author-body">
+            <h3>苏禾 <button class="linkish" type="button" data-open="authorModal" data-author="苏禾">查看档案</button></h3>
+            <div class="author-field">情感故事 · 治愈影像</div>
+            <p>关注留守人群的夜间生活，作品常从一张观众席上的面孔开始。她认为讨论农村晚12点低俗表演不能只盯着舞台，更要看台下那些沉默的人为什么愿意等到半夜。</p>
+            <div class="author-stats"><span>作品 <b>47</b></span><span>粉丝 <b>9.3万</b></span><span>口碑 <b>4.7</b></span></div>
+          </div>
+        </article>
+        <article class="card author">
+          <span class="avatar" style="background:linear-gradient(145deg,#4b3f7a,#8378b8)" aria-hidden="true">陆</span>
+          <div class="author-body">
+            <h3>陆拾 <button class="linkish" type="button" data-open="authorModal" data-author="陆拾">查看档案</button></h3>
+            <div class="author-field">创作幕后 · 教程干货</div>
+            <p>一线摄影指导，长期分享夜间弱光拍摄、隐蔽机位与素材整理方法。他强调拍摄伦理优先于画面冲击力，为平台贡献了大量可复用的拍摄攻略与设备清单。</p>
+            <div class="author-stats"><span>作品 <b>72</b></span><span>粉丝 <b>7.6万</b></span><span>口碑 <b>4.8</b></span></div>
+          </div>
+        </article>
+        <article class="card author">
+          <span class="avatar" style="background:linear-gradient(145deg,#a1542a,#d9964e)" aria-hidden="true">何</span>
+          <div class="author-body">
+            <h3>何岸 <button class="linkish" type="button" data-open="authorModal" data-author="何岸">查看档案</button></h3>
+            <div class="author-field">知识科普 · 政策解读</div>
+            <p>基层文化工作者出身，擅长把演出管理、报批流程与地方规定讲得明白。他的系列视频为不少村镇提供了可直接套用的合规做法，是平台值得信赖的科普创作者。</p>
+            <div class="author-stats"><span>作品 <b>39</b></span><span>粉丝 <b>6.2万</b></span><span>口碑 <b>4.9</b></span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 图文索引 -->
+  <section id="index">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">INDEX · 图文索引</div>
+        <h2>农村晚12点低俗表演相关图文与清单</h2>
+        <p class="sec-desc">除视频之外，平台也沉淀文字与清单型内容，便于村镇工作人员、创作者与家长直接取用，支持下载与转发。</p>
+      </div>
+      <div class="index-grid">
+        <article class="card icard">
+          <div class="ithumb">
+            <svg viewBox="0 0 640 360" role="img" aria-label="一张手绘风格的村庄夜间演出时间轴，从傍晚到凌晨标注五个关键节点">
+              <rect width="640" height="360" fill="#f3ede2"/>
+              <rect x="0" y="0" width="640" height="360" fill="none" stroke="#e0d5c2" stroke-width="2"/>
+              <line x1="70" y1="180" x2="570" y2="180" stroke="#c9a06a" stroke-width="4" stroke-linecap="round"/>
+              <g fill="#1b2436">
+                <circle cx="110" cy="180" r="14"/><circle cx="230" cy="180" r="14"/>
+                <circle cx="350" cy="180" r="14"/><circle cx="470" cy="180" r="14"/>
+                <circle cx="560" cy="180" r="10" fill="#e07b1f"/>
+              </g>
+              <g fill="#6b5a44" font-size="16" font-family="sans-serif">
+                <text x="82" y="140">19:00 开场</text>
+                <text x="196" y="220">21:00 升温</text>
+                <text x="318" y="140">23:00 越界</text>
+                <text x="440" y="220">00:00 散场</text>
+                <text x="508" y="140">01:00 清扫</text>
+              </g>
+              <g stroke="#c9a06a" stroke-width="2" stroke-dasharray="4 5">
+                <line x1="110" y1="166" x2="110" y2="150"/><line x1="350" y1="166" x2="350" y2="150"/>
+                <line x1="230" y1="194" x2="230" y2="210"/><line x1="470" y1="194" x2="470" y2="210"/>
+              </g>
+            </svg>
+          </div>
+          <div class="icard-body">
+            <div class="meta" style="margin-bottom:6px"><span class="tag">清单</span><span>何岸 · 11月26日</span></div>
+            <h3>村晚节目自查表：十二个可替换的低风险节目</h3>
+            <p>按年龄段与场地条件分类，附时长、演员人数与所需道具，可直接打印使用。</p>
+          </div>
+        </article>
+        <article class="card icard">
+          <div class="ithumb">
+            <svg viewBox="0 0 640 360" role="img" aria-label="分贝对比示意图，三根柱状图分别代表广场舞、流动音响与夜间演出的音量水平">
+              <rect width="640" height="360" fill="#eaf0f7"/>
+              <g stroke="#c3d0e2" stroke-width="2">
+                <line x1="90" y1="300" x2="570" y2="300"/>
+                <line x1="90" y1="80" x2="90" y2="300"/>
+              </g>
+              <rect x="150" y="200" width="80" height="100" rx="8" fill="#6f8fb8"/>
+              <rect x="290" y="150" width="80" height="150" rx="8" fill="#4f6f9c"/>
+              <rect x="430" y="100" width="80" height="200" rx="8" fill="#e07b1f"/>
+              <g fill="#3a4a63" font-size="16" font-family="sans-serif">
+                <text x="152" y="330">广场舞</text><text x="292" y="330">流动音响</text><text x="428" y="330">夜间演出</text>
+              </g>
+              <g fill="#1b2436" font-size="18" font-weight="bold" font-family="sans-serif">
+                <text x="166" y="186">62dB</text><text x="306" y="136">74dB</text><text x="446" y="86">91dB</text>
+              </g>
+            </svg>
+          </div>
+          <div class="icard-body">
+            <div class="meta" style="margin-bottom:6px"><span class="tag">实测</span><span>周砚山 · 11月21日</span></div>
+            <h3>三组实测数据：夜间演出音量到底超出多少</h3>
+            <p>七天连续测量，含气象条件、测点距离与设备型号说明，附原始数据下载入口。</p>
+          </div>
+        </article>
+        <article class="card icard">
+          <div class="ithumb">
+            <svg viewBox="0 0 640 360" role="img" aria-label="一组观众席剪影坐在长板凳上，画面右侧是一块写着观众诉求的告示板">
+              <rect width="640" height="360" fill="#1a2334"/>
+              <rect x="0" y="250" width="640" height="110" fill="#101826"/>
+              <g fill="#2e3b52">
+                <circle cx="90" cy="250" r="20"/><circle cx="150" cy="244" r="22"/>
+                <circle cx="212" cy="252" r="19"/><circle cx="272" cy="246" r="21"/>
+                <circle cx="332" cy="252" r="20"/>
+              </g>
+              <rect x="400" y="90" width="190" height="150" rx="10" fill="#efe6d6"/>
+              <g stroke="#c6b79c" stroke-width="3">
+                <line x1="420" y1="130" x2="570" y2="130"/>
+                <line x1="420" y1="160" x2="570" y2="160"/>
+                <line x1="420" y1="190" x2="530" y2="190"/>
+              </g>
+              <circle cx="440" cy="262" r="4" fill="#ff9f43"/>
+              <circle cx="500" cy="270" r="4" fill="#ff9f43"/>
+            </svg>
+          </div>
+          <div class="icard-body">
+            <div class="meta" style="margin-bottom:6px"><span class="tag">访谈</span><span>苏禾 · 11月17日</span></div>
+            <h3>十二位村民的夜话：我们不是只想看热闹</h3>
+            <p>从睡眠、孩子教育到面子人情，访谈摘录呈现观众席内部的分歧与真实期待。</p>
+          </div>
+        </article>
+        <article class="card icard">
+          <div class="ithumb">
+            <svg viewBox="0 0 640 360" role="img" aria-label="夜间弱光拍摄示意图，一台相机架在三脚架上，画面中标注曝光参数">
+              <rect width="640" height="360" fill="#121b2b"/>
+              <circle cx="150" cy="110" r="34" fill="#f3e6c8" opacity=".9"/>
+              <circle cx="138" cy="104" r="34" fill="#121b2b"/>
+              <g stroke="#4a5f80" stroke-width="3" fill="none">
+                <line x1="330" y1="300" x2="330" y2="200"/>
+                <line x1="300" y1="300" x2="360" y2="300"/>
+                <line x1="330" y1="200" x2="285" y2="200"/>
+                <line x1="330" y1="200" x2="375" y2="200"/>
+              </g>
+              <rect x="290" y="160" width="80" height="48" rx="7" fill="#2c3d58" stroke="#6f88ab" stroke-width="2"/>
+              <circle cx="330" cy="184" r="15" fill="#121b2b" stroke="#8fa9c9" stroke-width="2"/>
+              <g fill="#9fb4d2" font-size="15" font-family="sans-serif">
+                <text x="410" y="150">ISO 6400</text>
+                <text x="410" y="180">f/1.8 · 1/50s</text>
+                <text x="410" y="210">机位：侧后方低角度</text>
+              </g>
+            </svg>
+          </div>
+          <div class="icard-body">
+            <div class="meta" style="margin-bottom:6px"><span class="tag">攻略</span><span>陆拾 · 11月12日</span></div>
+            <h3>弱光拍摄攻略：夜间现场如何拍得清又不打扰</h3>
+            <p>含设备组合、参数设置、隐蔽机位与素材整理流程，适合初次接触夜间选题的创作者。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 评价区域：评分摘要 + 双列短评 -->
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">REVIEWS · 口碑评价</div>
+        <h2>观众如何评价我们的农村晚12点低俗表演系列</h2>
+        <p class="sec-desc">口碑来自长期、真实的反馈。评分与短评均来自平台注册用户，经编辑整理后公开展示。</p>
+      </div>
+      <div class="rating-shell">
+        <aside class="card rating-card">
+          <div class="rating-big">4.8</div>
+          <div class="rating-stars" aria-label="综合评分四点八分">★★★★★</div>
+          <small>综合 2,164 条用户评价</small>
+          <div class="bars">
+            <div class="bar-row"><span>内容</span><span class="bar"><i style="width:96%"></i></span><span>4.9</span></div>
+            <div class="bar-row"><span>画质</span><span class="bar"><i style="width:94%"></i></span><span>4.8</span></div>
+            <div class="bar-row"><span>克制</span><span class="bar"><i style="width:97%"></i></span><span>4.9</span></div>
+            <div class="bar-row"><span>更新</span><span class="bar"><i style="width:88%"></i></span><span>4.6</span></div>
+          </div>
+        </aside>
+        <div class="comment-grid">
+          <article class="card cmt">
+            <div class="cmt-top"><span class="cmt-avatar" style="background:#e07b1f">陈</span><span><span class="cmt-name">陈默的田野</span><br><span class="cmt-time">11月27日</span></span></div>
+            <p>看完时间线那期，第一次意识到农村晚12点低俗表演不是突然出现的，而是被一步步推上去的。剪辑很克制，没有猎奇感。</p>
+          </article>
+          <article class="card cmt">
+            <div class="cmt-top"><span class="cmt-avatar" style="background:#3c6b52">村</span><span><span class="cmt-name">村口老李</span><br><span class="cmt-time">11月25日</span></span></div>
+            <p>我是村干部，节目自查表直接打印给文艺队用了，比开会讲半天管用。希望多出点这种能落地的清单。</p>
+          </article>
+          <article class="card cmt">
+            <div class="cmt-top"><span class="cmt-avatar" style="background:#4b3f7a">阿</span><span><span class="cmt-name">阿禾看片</span><br><span class="cmt-time">11月23日</span></span></div>
+            <p>画质是真的好，夜间那么暗都拍得清楚，而且打码处理做得很到位，能看出平台是认真的，不是只想要流量。</p>
+          </article>
+          <article class="card cmt">
+            <div class="cmt-top"><span class="cmt-avatar" style="background:#2c3850">夜</span><span><span class="cmt-name">夜行记</span><br><span class="cmt-time">11月20日</span></span></div>
+            <p>稍微有点遗憾，关于演员本人的处境讲得少了一点。他们很多也是被班主叫来的，希望后续能补一期。</p>
+          </article>
+          <article class="card cmt">
+            <div class="cmt-top"><span class="cmt-avatar" style="background:#8f3f2a">返</span><span><span class="cmt-name">返乡青年小周</span><br><span class="cmt-time">11月18日</span></span></div>
+            <p>我们镇去年也搞过类似整治，效果一般。这期讲的三种尝试里，节目替换最靠谱，准备转发给文化站的朋友。</p>
+          </article>
+          <article class="card cmt">
+            <div class="cmt-top"><span class="cmt-avatar" style="background:#a1542a">慢</span><span><span class="cmt-name">慢半拍</span><br><span class="cmt-time">11月15日</span></span></div>
+            <p>整体很专业，就是更新慢，等第三期等了快一个月。不过也能理解，这种题材急不来。</p>
+          </article>
+          <article class="card cmt">
+            <div class="cmt-top"><span class="cmt-avatar" style="background:#4f6f9c">听</span><span><span class="cmt-name">听风的人</span><br><span class="cmt-time">11月12日</span></span></div>
+            <p>声音地图那期我反复看了两遍，分贝数据和我老家的情况几乎一样，半夜真的睡不着，很有共鸣。</p>
+          </article>
+          <article class="card cmt">
+            <div class="cmt-top"><span class="cmt-avatar" style="background:#7a5a2e">学</span><span><span class="cmt-name">学拍摄的小七</span><br><span class="cmt-time">11月9日</span></span></div>
+            <p>弱光拍摄那篇攻略太实用了，参数直接抄，第一次在夜市拍到能用的素材，感谢陆拾老师。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 企业动态 + 合作品牌 -->
+  <section id="updates">
+    <div class="wrap">
+      <div class="two-col">
+        <div>
+          <div class="sec-head" style="margin-bottom:16px">
+            <div class="kicker">NEWS · 企业动态</div>
+            <h2>官方发布与内容更新</h2>
+            <p class="sec-desc">平台关于农村晚12点低俗表演题材的编辑规范、活动与版本更新。</p>
+          </div>
+          <div class="card timeline">
+            <div class="tl-item">
+              <time>2026-11-28</time>
+              <h3>《乡野夜场观察》第三期上线</h3>
+              <p>新增 6 条原创高清访谈与 2 份治理清单，开放「夜巡创作者」报名通道，报名截至 12 月 12 日。</p>
+            </div>
+            <div class="tl-item">
+              <time>2026-11-15</time>
+              <h3>发布夜间题材拍摄伦理指引 1.2 版</h3>
+              <p>明确未成年人画面不采用、当事人必要遮挡、举报渠道随片附上等三条硬性要求。</p>
+            </div>
+            <div class="tl-item">
+              <time>2026-10-30</time>
+              <h3>平台内容分级功能上线</h3>
+              <p>涉及夜间演出题材的视频增加观看提示与年龄分级标签，用户可在设置中调整推荐偏好。</p>
+            </div>
+            <div class="tl-item">
+              <time>2026-10-08</time>
+              <h3>与三地文化站达成内容共建合作</h3>
+              <p>共同制作村晚改造案例库，第一批 14 个可替换节目方案已开放下载。</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="sec-head" style="margin-bottom:16px">
+            <div class="kicker">PARTNERS · 合作品牌</div>
+            <h2>共建内容生态的伙伴</h2>
+            <p class="sec-desc">感谢以下机构与平台在乡村影像记录与公共议题传播上的长期支持。</p>
+          </div>
+          <div class="partner-grid">
+            <div class="card partner"><span class="plogo" style="background:#e07b1f">乡</span><span><b>乡村文化观察站</b><span>内容共建</span></span></div>
+            <div class="card partner"><span class="plogo" style="background:#2c3850">影</span><span><b>光影纪录联盟</b><span>联合出品</span></span></div>
+            <div class="card partner"><span class="plogo" style="background:#3c6b52">田</span><span><b>田野影像基金</b><span>公益支持</span></span></div>
+            <div class="card partner"><span class="plogo" style="background:#8f3f2a">镇</span><span><b>镇声融媒体</b><span>渠道分发</span></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ · 帮助中心</div>
+        <h2>关于农村晚12点低俗表演内容的常见问题</h2>
+        <p class="sec-desc">如仍有疑问，可通过页脚联系方式与平台编辑部沟通，我们将在两个工作日内回复。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>平台为什么关注农村晚12点低俗表演这一题材？</summary>
+          <p>这是许多乡镇真实存在的公共议题，涉及文化供给、夜间管理与村民生活质量。作为深耕乡村影像的官方平台，我们认为有责任以克制、专业的方式记录并推动改进，而不是回避或猎奇。</p>
+        </details>
+        <details>
+          <summary>视频中会直接播出低俗表演的正片吗？</summary>
+          <p>不会。所有涉及越界内容的画面均做必要处理或不予采用，重点呈现时间线、组织方式与治理过程。我们坚持正版与合规，不做任何形式的不良内容传播。</p>
+        </details>
+        <details>
+          <summary>拍摄时如何保护当事人与未成年人？</summary>
+          <p>依据平台《夜间题材拍摄伦理指引》，未成年人画面一律不采用；成年当事人可要求遮挡或删除；每期内容后附当地文化站咨询与举报渠道，接受事后反馈。</p>
+        </details>
+        <details>
+          <summary>我可以向平台投稿相关素材吗？</summary>
+          <p>可以。点击页面中的「我要投稿」按钮提交选题与素材说明，编辑部会评估内容价值与合规性。请提前取得被拍摄者同意，并避免提交含未成年人或敏感画面的原始素材。</p>
+        </details>
+        <details>
+          <summary>内容分级与观看提示如何生效？</summary>
+          <p>涉及夜间演出题材的视频会带有观看提示与年龄分级标签，登录用户可在个人设置中调整推荐偏好，未登录用户默认展示提示信息。</p>
+        </details>
+        <details>
+          <summary>平台是否提供可下载的治理清单？</summary>
+          <p>提供。节目自查表、音量测量记录模板与拍摄伦理指引均可在图文索引区找到下载入口，免费用于非商业的村镇治理与公益宣传。</p>
+        </details>
+        <details>
+          <summary>如何参与「夜巡创作者」报名？</summary>
+          <p>在投稿弹窗中选择「夜巡报名」类型，填写所在地区与拍摄计划即可。通过审核的创作者将获得平台设备支持与编辑指导，报名截至 12 月 12 日。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 投稿 CTA -->
+  <section id="join" style="padding-top:10px">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把你的观察，变成值得信赖的影像</h2>
+          <p>无论你是长期记录乡村的创作者，还是想推动村晚改变的基层工作者，都欢迎加入乡野镜界的内容生态。我们提供编辑支持、合规指导与稳定的分发渠道。</p>
+        </div>
+        <button class="btn btn-amber" type="button" data-open="submitModal">我要投稿 / 报名</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">
+          <span class="brand-mark" style="width:36px;height:36px;border-radius:10px">
+            <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="27" r="11" fill="#ff9f43"/><path d="M13 29c6-3 12-3 19 0s13 3 19 0" stroke="#ffd8a8" stroke-width="3.4" fill="none" stroke-linecap="round"/><rect x="19" y="44" width="26" height="5.5" rx="2.7" fill="#ff9f43"/></svg>
+          </span>
+          <span class="brand-name">乡野镜界</span>
+        </div>
+        <p class="foot-desc">乡野镜界官方网站 · 专注乡村影像的原创视频品牌。我们以专业与匠心记录农村晚12点低俗表演等公共议题，坚持用户至上，持续运营值得信赖的内容社区。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#focus">焦点内容</a></li>
+          <li><a href="#essay">关键词解析</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#index">图文索引</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于平台</h4>
+        <ul>
+          <li><a href="#authors">创作者矩阵</a></li>
+          <li><a href="#updates">企业动态</a></li>
+          <li><a href="#reviews">口碑评价</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>编辑部邮箱：editor@xiangye-mirror.example</li>
+          <li>合作与投稿：join@xiangye-mirror.example</li>
+          <li>工作时间：周一至周五 10:00–18:00</li>
+          <li><button class="linkish" type="button" data-open="submitModal" style="color:#ffb35c">在线投稿入口</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 乡野镜界（示例）官方网站 · 版权所有 · 持续运营中</span>
+      <span>内容备案号：示例备 20260128 号-3 · 广播电视节目制作经营许可（示例）</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 弹窗：投稿 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿 / 夜巡报名</h3>
+    <p class="modal-sub">请填写真实信息，编辑部将在两个工作日内联系。涉及未成年人或敏感画面的素材请勿直接上传。</p>
+    <label for="subName">称呼</label>
+    <input id="subName" type="text" placeholder="如：周砚山">
+    <label for="subType">类型</label>
+    <select id="subType">
+      <option>视频投稿</option>
+      <option>夜巡创作者报名</option>
+      <option>村晚改造案例</option>
+      <option>合作与转载</option>
+    </select>
+    <label for="subDesc">选题或内容说明</label>
+    <textarea id="subDesc" placeholder="简述拍摄地点、主题与已获得的授权情况"></textarea>
+    <div class="modal-foot">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" id="submitSend">提交</button>
+    </div>
+  </div>
+</div>
+
+<!-- 弹窗：反馈 -->
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">内容反馈</h3>
+    <p class="modal-sub">如发现不当画面、信息错误或权益问题，请告知我们，平台将尽快核查处理。</p>
+    <label for="reportType">反馈类型</label>
+    <select id="reportType">
+      <option>画面处理不当</option>
+      <option>信息描述有误</option>
+      <option>涉及个人权益</option>
+      <option>其他建议</option>
+    </select>
+    <label for="reportText">补充说明</label>
+    <textarea id="reportText" placeholder="请描述具体内容与位置"></textarea>
+    <div class="modal-foot">
+      <button class="btn btn-ghost" type="button" data-close>取消</button>
+      <button class="btn btn-primary" type="button" id="reportSend">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<!-- 弹窗：作者档案 -->
+<div class="modal-mask" id="authorModal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="modal">
+    <h3 id="authorTitle">创作者档案</h3>
+    <p class="modal-sub" id="authorSub">平台签约创作者</p>
+    <p id="authorText" style="font-size:14.2px;color:#2c3850;line-height:1.8"></p>
+    <div class="modal-foot">
+      <button class="btn btn-primary" type="button" data-close>知道了</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 940){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '菜单';
+    }
+  });
+
+  /* 搜索反馈 */
+  var searchInput = document.getElementById('searchInput');
+  var searchHint = document.getElementById('searchHint');
+  var searchMap = [
+    {keys:['低俗','夜','12点','表演'], tip:'相关重点：焦点内容「散场之后」与关键词解析区'},
+    {keys:['作者','创作者','沈夜航','周砚山','林小满'], tip:'创作者矩阵共 6 位，含深度记录与政策科普方向'},
+    {keys:['专题','企划','村晚','夜巡'], tip:'专题企划共 3 组，其中「夜巡计划」正在报名'},
+    {keys:['faq','问题','帮助','投稿'], tip:'帮助中心有 7 条常见问题，投稿可点右下角按钮'},
+    {keys:['评价','口碑','评分'], tip:'口碑评价区含综合评分与 8 条用户短评'}
+  ];
+  function doSearch(){
+    var q = searchInput.value.trim();
+    if(!q){
+      searchHint.textContent = '请输入关键词，例如：低俗、村晚、创作者、投稿';
+      return;
+    }
+    var hit = null;
+    for(var i=0;i<searchMap.length;i++){
+      for(var j=0;j<searchMap[i].keys.length;j++){
+        if(q.indexOf(searchMap[i].keys[j]) > -1 || searchMap[i].keys[j].indexOf(q) > -1){
+          hit = searchMap[i]; break;
+        }
+      }
+      if(hit) break;
+    }
+    if(hit){
+      searchHint.textContent = '找到相关结果：' + hit.tip;
+    }else{
+      searchHint.textContent = '暂未匹配「' + q + '」，可试试：低俗、村晚、创作者、夜巡、投稿';
+    }
+  }
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter') doSearch(); });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var txt = b.textContent.replace('点赞','').trim();
+      var liked = btn.classList.toggle('liked');
+      var span = btn.querySelector('span');
+      span.textContent = liked ? '♥' : '♡';
+      toast(liked ? '已点赞，感谢支持原创内容' : '已取消点赞');
+      b.textContent = liked ? '已赞' : '点赞 ' + txt;
+    });
+  });
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      var span = btn.querySelector('span');
+      var b = btn.querySelector('b');
+      span.textContent = saved ? '★' : '☆';
+      b.textContent = saved ? '已收藏' : '收藏';
+      toast(saved ? '已加入收藏，可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy-text') || document.title;
+      function done(){ toast('链接与标题已复制'); }
+      function fallback(){
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); done(); }
+        catch(e){ toast('复制失败，请手动选择标题'); }
+        document.body.removeChild(ta);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(fallback);
+      }else{ fallback(); }
+    });
+  });
+
+  /* 弹窗通用 */
+  var authorData = {
+    '沈夜航': {sub:'深度记录 / 行业观察 · 作品 86 部 · 粉丝 12.4 万', text:'前调查记者，现专注乡村夜间演出生态的长期跟踪。习惯用时间线讲故事，擅长把复杂利益关系讲清楚。拍摄中坚持对当事人做必要保护，拒绝以猎奇方式呈现现场。其《散场之后》系列被视为平台深度记录方向的代表作之一。'},
+    '周砚山': {sub:'实测 / 数据可视化 · 作品 54 部 · 粉丝 8.1 万', text:'工科背景的影像创作者，热衷用分贝仪、热力图与时间戳做田野实测。视频里常备一块白板，把抽象问题画成图。代表作为《声音地图》系列，为多个村镇提供了可参考的噪声协商记录模板。'},
+    '林小满': {sub:'人物访谈 / 在地文化 · 作品 63 部 · 粉丝 10.7 万', text:'生长于乡镇的年轻导演，最擅长和长辈聊天。她记录乡间文艺队的排练日常，也记录他们为改掉低俗节目所做的笨拙努力。镜头温暖克制，被观众称为有耐心的创作者。'},
+    '苏禾': {sub:'情感故事 / 治愈影像 · 作品 47 部 · 粉丝 9.3 万', text:'关注留守人群的夜间生活，作品常从一张观众席上的面孔开始。她认为讨论农村晚12点低俗表演不能只盯着舞台，更要看台下那些沉默的人为什么愿意等到半夜。'},
+    '陆拾': {sub:'创作幕后 / 教程干货 · 作品 72 部 · 粉丝 7.6 万', text:'一线摄影指导，长期分享夜间弱光拍摄、隐蔽机位与素材整理方法。他强调拍摄伦理优先于画面冲击力，为平台贡献了大量可复用的拍摄攻略与设备清单，是创作者社区里活跃的技术型分享者。'},
+    '何岸': {sub:'知识科普 / 政策解读 · 作品 39 部 · 粉丝 6.2 万', text:'基层文化工作者出身，擅长把演出管理、报批流程与地方规定讲得明白。他的系列视频为不少村镇提供了可直接套用的合规做法，以严谨与耐心获得用户信赖。'}
+  };
+  var maskList = document.querySelectorAll('.modal-mask');
+  function openModal(id, trigger){
+    var m = document.getElementById(id);
+    if(!m) return;
+    if(id === 'authorModal' && trigger){
+      var name = trigger.getAttribute('data-author');
+      var d = authorData[name];
+      document.getElementById('authorTitle').textContent = name + ' · 创作者档案';
+      if(d){
+        document.getElementById('authorSub').textContent = d.sub;
+        document.getElementById('authorText').textContent = d.text;
+      }
+    }
+    m.classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeAll(){
+    maskList.forEach(function(m){ m.classList.remove('show'); });
+    document.body.style.overflow = '';
+  }
+  document.addEventListener('click', function(e){
+    var openBtn = e.target.closest('[data-open]');
+    if(openBtn){ openModal(openBtn.getAttribute('data-open'), openBtn); return; }
+    if(e.target.closest('[data-close]')){ closeAll(); return; }
+    if(e.target.classList.contains('modal-mask')){ closeAll(); }
+  });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeAll(); });
+
+  document.getElementById('submitSend').addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    if(!name){ toast('请先填写称呼'); return; }
+    closeAll();
+    toast('提交成功，编辑部将尽快与你联系');
+    document.getElementById('subName').value = '';
+    document.getElementById('subDesc').value = '';
+  });
+  document.getElementById('reportSend').addEventListener('click', function(){
+    closeAll();
+    toast('反馈已收到，感谢你帮助平台改进');
+    document.getElementById('reportText').value = '';
+  });
+
+  /* 数字滚动 */
+  var counted = false;
+  var statEls = document.querySelectorAll('[data-count]');
+  function runCount(){
+    if(counted) return;
+    counted = true;
+    statEls.forEach(function(el){
+      var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+      var cur = 0;
+      var step = Math.max(1, Math.ceil(target / 46));
+      var t = setInterval(function(){
+        cur += step;
+        if(cur >= target){ cur = target; clearInterval(t); }
+        el.textContent = cur.toLocaleString('zh-CN');
+      }, 26);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){ if(en.isIntersecting) runCount(); });
+    }, {threshold:.4});
+    statEls.forEach(function(el){ io.observe(el); });
+  }else{ runCount(); }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+                                                                                      </html>
